@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">JARVIS</string>
+    <string name="accessibility_service_description">Allows JARVIS to inspect non-sensitive screen elements and perform user-requested taps, scrolling, and text entry when enabled.</string>
+    <string name="notification_channel_wake_name">JARVIS Wake Word Service</string>
+    <string name="notification_channel_wake_desc">Active while JARVIS listens for the wake phrase or maintains voice session</string>
+    <string name="notification_wake_title">JARVIS Listening</string>
+    <string name="notification_wake_text">Listening for "Hey Jarvis" in background</string>
+    <string name="notification_action_stop">Stop</string>
+    <string name="settings_title">JARVIS Settings</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_settings">Open settings</string>
+    <string name="cd_mic_toggle">Toggle microphone listening</string>
+    <string name="cd_stop_speaking">Stop JARVIS speaking</string>
+    <string name="cd_orb">JARVIS 3D neural orb</string>
+    <string name="cd_wake_toggle">Toggle background wake word</string>
+</resources>

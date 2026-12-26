@@ -1,0 +1,6 @@
+{
+  "name": "JARVIS",
+  "description": "Futuristic AI voice assistant with 3D reactive orb, Gemini Live, OpenRouter, real-time web search, and Android phone control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
